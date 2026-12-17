@@ -6,7 +6,7 @@ changed — with its tool execution running inside an NVIDIA OpenShell sandbox
 whose policy allows two binaries, one host, and read-only methods.
 
 Built for the OpenClaw Challenge: Round 2 (DEV), Workshop Wonders track.
-Full write-up: <!-- DEV article URL goes here after submission -->
+DEV article: https://dev.to/semjincrom/repo-watchman-a-read-only-github-check-in-with-openclaw-and-openshell-3np3
 Demo video (20s): https://youtu.be/o0B2EhNA1IQ
 
 ## The job
