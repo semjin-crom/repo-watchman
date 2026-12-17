@@ -7,6 +7,7 @@ whose policy allows two binaries, one host, and read-only methods.
 
 Built for the OpenClaw Challenge: Round 2 (DEV), Workshop Wonders track.
 Full write-up: <!-- DEV article URL goes here after submission -->
+Demo video (20s): https://youtu.be/o0B2EhNA1IQ
 
 ## The job
 

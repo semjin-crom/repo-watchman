@@ -2,6 +2,8 @@
 
 *Submission for the OpenClaw Challenge — North Pole Security Award (NVIDIA OpenShell). Track: Workshop Wonders.*
 
+https://youtu.be/o0B2EhNA1IQ
+
 > Repo Watchman uses OpenClaw to fetch public GitHub metadata and compare it
 > with a prior snapshot. The permitted check-in completed. In a separate
 > direct boundary test, OpenShell's Layer 7 proxy returned a structured
